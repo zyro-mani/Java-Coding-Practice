@@ -50,4 +50,19 @@ Finds the second-largest distinct element in an integer array without using buil
 ## 📂 Repository Structure
 
 ```text
-Java-C
+Java-Coding-Practice/
+│
+├── README.md
+├── ReverseNumber.java
+├── PalindromeNumber.java
+└── SecondLargest.java
+```
+
+## 📅 Repository Information
+
+- **Created Date:** December 1, 2026
+- **Last Updated:** December 1, 2026
+
+---
+
+*Learning, Practicing, and Improving Every Day.* 🚀
